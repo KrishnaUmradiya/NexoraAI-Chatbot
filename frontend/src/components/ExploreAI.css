@@ -1,0 +1,247 @@
+.explore-ai-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 38px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.explore-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 230px;
+  padding: 38px 42px;
+  overflow: hidden;
+  border-radius: 17px;
+  background: linear-gradient(120deg, #171b4b, #4935c8);
+  color: #fff;
+}
+
+.explore-hero-content {
+  max-width: 620px;
+}
+
+.explore-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #d2caff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.explore-hero h1 {
+  margin: 15px 0 10px;
+  font-size: 34px;
+  line-height: 1.25;
+}
+
+.explore-hero h1 span {
+  color: #c7bbff;
+}
+
+.explore-hero p {
+  max-width: 520px;
+  margin: 0;
+  color: #deddf6;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.explore-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 130px;
+  height: 130px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ded7ff;
+  transform: rotate(8deg);
+}
+
+.explore-section {
+  margin-top: 35px;
+}
+
+.explore-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.explore-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.explore-section-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.explore-section-heading > span {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.explore-card {
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid var(--border-color);
+  border-radius: 13px;
+  background: var(--bg-card);
+  transition: 0.2s ease;
+}
+
+.explore-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-color);
+  box-shadow: 0 8px 24px rgba(35, 30, 90, 0.06);
+}
+
+.explore-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 11px;
+}
+
+.explore-card-icon.purple {
+  background: #f0edff;
+  color: #6652d9;
+}
+
+.explore-card-icon.pink {
+  background: #fff0f5;
+  color: #d64e8b;
+}
+
+.explore-card-icon.blue {
+  background: #edf5ff;
+  color: #3979d7;
+}
+
+.explore-card-icon.orange {
+  background: #fff3e9;
+  color: #d77a32;
+}
+
+.explore-card-icon.green {
+  background: #eaf8f0;
+  color: #299665;
+}
+
+.explore-card-icon.yellow {
+  background: #fff8df;
+  color: #c18b17;
+}
+
+.explore-card h3 {
+  margin: 17px 0 7px;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.explore-card-description {
+  min-height: 42px;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.explore-prompts {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.explore-prompts-label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--text-muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.explore-prompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 1px solid var(--border-color);
+  background: transparent;
+  color: var(--text-secondary);
+  text-align: left;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1.5;
+  transition: 0.2s ease;
+}
+
+.explore-prompt:last-child {
+  border-bottom: none;
+}
+
+.explore-prompt span {
+  flex: 1;
+}
+
+.explore-prompt svg {
+  flex-shrink: 0;
+  color: var(--accent-color);
+}
+
+.explore-prompt:hover {
+  color: var(--accent-color);
+}
+
+@media (max-width: 1050px) {
+  .explore-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .explore-ai-page {
+    padding: 22px 16px;
+  }
+
+  .explore-hero {
+    min-height: auto;
+    padding: 28px 22px;
+  }
+
+  .explore-hero h1 {
+    font-size: 27px;
+  }
+
+  .explore-hero-icon {
+    display: none;
+  }
+
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+}

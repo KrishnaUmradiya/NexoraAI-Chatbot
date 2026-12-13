@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bg-primary: #0b0d16;
+  --bg-secondary: #10121e;
+  --bg-card: #131624;
+  --bg-input: #171927;
+
+  --text-primary: #f4f4f8;
+  --text-secondary: #9293a8;
+  --text-muted: #77798d;
+
+  --border-color: #282a3e;
+  --accent-color: #a78bfa;
+  --accent-bg: #242039;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  --bg-primary: #f5f6fc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-input: #f0eff7;
+
+  --text-primary: #17182a;
+  --text-secondary: #66677d;
+  --text-muted: #85859a;
+
+  --border-color: #e3e3ed;
+  --accent-color: #7448d9;
+  --accent-bg: #eee8ff;
+}
+[data-theme="light"] .sidebar-link.active {
+  background: #e5dcff;
+  color: #6338c5;
+  border: 1px solid #c9b8ff;
+}
+/* Apply Global Theme */
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition:
+    background 0.25s,
+    color 0.25s;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
