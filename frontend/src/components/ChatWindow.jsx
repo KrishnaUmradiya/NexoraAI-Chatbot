@@ -124,7 +124,7 @@ function ChatWindow({
             {messages.map((message, index) => (
               <div className="message-row" key={index}>
                 <div className="message-avatar">
-                  {message.role === "user" ? "K" : "✦"}
+                  {message.role === "user" ? "U" : "✦"}
                 </div>
 
                 <div className="message-content">
