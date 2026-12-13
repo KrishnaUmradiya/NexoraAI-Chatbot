@@ -61,14 +61,13 @@ function ChatWindow({
     <main className="main-content">
       {/* Header */}
       <header className="chat-header">
+        {/* Mobile Menu - Left Side */}
+        <button className="mobile-menu-btn" onClick={onMenuClick}>
+          <Menu size={23} />
+        </button>
+
+        {/* Brand - Right Side */}
         <div className="mobile-brand">
-          <button
-            className="mobile-menu-btn"
-            onClick={onMenuClick}
-            title="Open menu"
-          >
-            <Menu size={23} />
-          </button>
           <span>✦</span> Nexora AI
         </div>
 
@@ -77,8 +76,6 @@ function ChatWindow({
           Nexora AI Assistant
           <span className="dropdown-arrow">⌄</span>
         </div>
-
-        <button className="share-btn">↗ Share</button>
       </header>
 
       {/* Chat Body */}

@@ -551,6 +551,7 @@ button {
   display: none;
 }
 
+/* Mobile Sidebar & Header */
 @media (max-width: 768px) {
   .sidebar {
     display: flex;
@@ -562,9 +563,7 @@ button {
     min-width: 280px;
     height: 100dvh;
     z-index: 1001;
-
     padding: 22px 17px;
-
     transform: translateX(-100%);
     transition: transform 0.3s ease;
   }
@@ -587,34 +586,33 @@ button {
     z-index: 1000;
   }
 
-  .mobile-brand {
-    display: flex;
-    align-items: center;
-    font-weight: 700;
-    font-size: 17px;
-  }
-
-  .mobile-menu-btn {
-    display: flex;
-  }
-
-  .chat-header {
-    justify-content: space-between;
-  }
-}
-
-/* Responsive Design */
-
-@media (max-width: 768px) {
+  /* Chat Header */
   .chat-header {
     height: 65px;
     padding: 0 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
 
+  /* Menu Button - Left Side */
+  .mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: auto;
+    flex-shrink: 0;
+  }
+
+  /* Brand - Right Side */
   .mobile-brand {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
     font-weight: 700;
     font-size: 17px;
+    margin-left: auto;
+    text-align: right;
   }
 
   .mobile-brand span {
@@ -626,6 +624,7 @@ button {
     display: none;
   }
 
+  /* Chat Body */
   .chat-body {
     padding: 20px 16px;
   }
@@ -638,6 +637,7 @@ button {
     grid-template-columns: 1fr;
   }
 
+  /* Chat Footer */
   .chat-footer {
     padding: 12px 12px 15px;
   }
@@ -651,6 +651,7 @@ button {
   }
 }
 
+/* Small Mobile Screens */
 @media (max-width: 400px) {
   .share-btn {
     padding: 8px 11px;
