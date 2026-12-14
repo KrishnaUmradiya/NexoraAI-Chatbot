@@ -74,7 +74,7 @@ function ChatWindow({
         <div className="model-selector">
           <span className="status-dot"></span>
           Nexora AI Assistant
-          <span className="dropdown-arrow">⌄</span>
+          
         </div>
       </header>
 

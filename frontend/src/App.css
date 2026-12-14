@@ -36,7 +36,7 @@ button {
   width: 265px;
   min-width: 265px;
   background: var(--bg-secondary);
-  border-right: 1px solid #252638;
+  border-right: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -304,8 +304,8 @@ button {
 }
 
 .suggestion-card:hover {
-  border-color: #9162ed;
-  background: #19192c;
+  border-color: var(--accent-color);
+  background: var(--accent-bg);
   transform: translateY(-3px);
 }
 
